@@ -19,4 +19,4 @@ print("8" in a)
 <img width="740" height="190" alt="image" src="https://github.com/user-attachments/assets/1eada1ee-053f-4216-a425-1b9d6fb64d8c" />
 
 ## Result
-Thus the given program is verified and executed sucessfully
+Thus the given program is verified and executed sucessfully..
