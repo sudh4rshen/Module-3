@@ -30,4 +30,4 @@ print(l1)
 <img width="405" height="139" alt="image" src="https://github.com/user-attachments/assets/5e9953c8-c2f5-454b-9bb9-88d7bb548f51" />
 
 ## Result
-Thus, the program has been successfully executed.
+Thus, the program has been successfully executed..
